@@ -24,17 +24,24 @@ export default function Home() {
       <p className="more"><Link href="/calendar">See the full calendar</Link></p>
 
       <section className="work">
-        <h2>Less posting. <span>More showing up.</span></h2>
+        <div className="lawn">
+          <h2>Less posting. <span>More showing up.</span></h2>
+          <img src="/photos/white-house.webp" width={1800} height={999} loading="lazy"
+            alt="About twenty club members in suits and coats at the White House, with an American flag behind them" />
+        </div>
         <div className="panels">
           <div>
+            <img src="/photos/meeting.webp" width={1100} height={709} loading="lazy" alt="Students listening around a table at a club meeting" />
             <h3>Talk it out</h3>
             <p>Taxes, free speech, foreign policy. Bring an opinion and be ready to defend it.</p>
           </div>
           <div>
+            <img src="/photos/campaign.webp" width={1100} height={708} loading="lazy" alt="Ten club members outdoors with a campaign sign and a large American flag" />
             <h3>Work a race</h3>
             <p>Knock doors and make calls for Republican candidates in Charlottesville and across Virginia.</p>
           </div>
           <div>
+            <img src="/photos/black-tie.webp" width={1100} height={711} loading="lazy" alt="Four club members in formal wear between American flags" />
             <h3>Find your people</h3>
             <p>Speakers, socials and friends who will still be around after the election.</p>
           </div>

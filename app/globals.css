@@ -33,7 +33,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav nav a { padding: .4rem 0; border-bottom: 3px solid transparent; }
 .nav nav a:hover, .nav nav a[aria-current] { border-color: var(--red); }
 .wordmark { display: flex; align-items: center; gap: .85rem; font: 800 1.25rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em; }
-.seal { height: auto; }
+.seal, .lawn img { height: auto; }
 .wordmark .seal { width: 5.5rem; }
 
 .button { display: inline-block; padding: .95rem 1.9rem; clip-path: var(--cut); background: var(--bone); color: var(--ink); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s, color .15s; }
@@ -62,15 +62,19 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @keyframes tear { 15% { transform: rotate(5deg); } to { transform: translate(2rem, 26rem) rotate(35deg); opacity: 0; visibility: hidden; } }
 .more { padding: 1.75rem var(--gutter) 0; text-align: right; font-weight: 600; }
 
-.work { padding-top: clamp(4rem, 8vw, 7.5rem); }
-.work h2 { padding: 0 var(--gutter); font-size: clamp(3.5rem, 11vw, 13rem); }
-.work h2 { line-height: .92; }
-.work h2 span { display: block; color: #e8323f; }
-.panels { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(2.5rem, 5vw, 4.5rem); }
-.panels > div { --slant: 3.5vw; display: flex; flex-direction: column; justify-content: end; min-height: 33rem; padding: 2.5rem calc(var(--slant) + 1rem) 2.75rem var(--gutter); background: linear-gradient(#0b0c0f00 25%, #0b0c0fe6 70%), url(/rotunda.webp) 38% 62% / 330%; }
+.lawn { position: relative; margin-top: clamp(2rem, 4vw, 3.5rem); }
+.lawn h2 { position: absolute; z-index: 1; top: 3.2vw; left: var(--gutter); font-size: 8.4vw; line-height: .92; }
+.lawn h2 span { display: block; color: #e8323f; }
+.lawn img { width: 100%; }
+.panels { display: grid; grid-template-columns: repeat(3, 1fr); }
+.panels > div { --slant: 3.5vw; --bg: var(--ink); position: relative; display: flex; flex-direction: column; padding: 0 calc(var(--slant) + 1rem) 2.75rem var(--gutter); background: var(--bg); }
 .panels > div + div { margin-left: calc(-1 * var(--slant)); padding-left: calc(var(--slant) + 1.25rem); clip-path: polygon(var(--slant) 0, 100% 0, 100% 100%, 0 100%); }
-.panels > :nth-child(2) { background: linear-gradient(#c8182400 10%, var(--red) 62%), url(/rotunda.webp) 50% 24% / 300% var(--red); background-blend-mode: normal, multiply; color: #fff; }
-.panels > :nth-child(3) { background: var(--bone); color: var(--ink); padding-right: var(--gutter); }
+.panels > :nth-child(2) { --bg: var(--red); color: #fff; }
+.panels > :nth-child(3) { --bg: var(--bone); color: var(--ink); }
+.panels > div:last-child { padding-right: var(--gutter); }
+.panels img { position: absolute; inset: 0 0 auto; width: 100%; height: 25vw; object-fit: cover; }
+.panels > :nth-child(2) img { object-position: left; }
+.panels > div::before { content: ''; height: 25vw; margin-bottom: 1.5rem; }
 .panels h3 { font-size: clamp(3.25rem, 5.6vw, 6.5rem); }
 .panels p { max-width: 24rem; margin-top: 1rem; }
 
@@ -138,9 +142,12 @@ footer a { margin-right: 1.25rem; }
   .tabs a { height: 7rem; font-size: .9375rem; line-height: 1.2; }
   .tabs li:nth-child(n + 4) { display: none; }
   .panels, .give { grid-template-columns: 1fr; }
-  .panels > div { --slant: 3rem; min-height: 24rem; padding: 2rem var(--gutter) 4rem; }
-  .panels > div + div { margin: calc(-1 * var(--slant)) 0 0; padding: 5rem var(--gutter) 4rem; clip-path: polygon(0 var(--slant), 100% 0, 100% 100%, 0 100%); }
-  .panels > :nth-child(3) { padding-bottom: 2.5rem; }
+  .lawn h2 { position: static; padding: 2rem var(--gutter) 1.5rem; font-size: 17.5vw; }
+  .panels > div { --slant: 3rem; padding: 0 var(--gutter) 5rem; }
+  .panels > div + div { margin: calc(-1 * var(--slant)) 0 0; padding: 0 var(--gutter) 5rem; clip-path: polygon(0 var(--slant), 100% 0, 100% 100%, 0 100%); }
+  .panels > div:last-child { padding-bottom: 2.5rem; }
+  .panels img { height: 72vw; }
+  .panels > div::before { height: 72vw; }
   #dues { min-height: 38rem; }
   #donate { min-height: 28rem; }
 }
