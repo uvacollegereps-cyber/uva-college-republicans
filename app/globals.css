@@ -8,8 +8,6 @@
   --red: #c81824;
   --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
   --display: 'Big Shoulders Variable', Impact, 'Arial Narrow', sans-serif;
-  --gap: var(--ink);
-  --accent: var(--red);
   --cut: polygon(.8rem 0, 100% 0, 100% calc(100% - .8rem), calc(100% - .8rem) 100%, 0 100%, 0 .8rem);
 }
 * { box-sizing: border-box; margin: 0; }
@@ -85,8 +83,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .give p { max-width: 27rem; margin-top: 1rem; }
 .give .price { font: 800 2.25rem/1 var(--display); text-transform: uppercase; }
 .give .button { margin-top: 1.75rem; }
-#dues { background: var(--red) url(/dust.webp); color: #fff; --gap: var(--red); --accent: var(--ink); }
-#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(13rem, 24vw, 27rem); color: #10214d; --accent: #fff; }
+#dues { background: var(--red) url(/dust.webp); color: #fff; }
+#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(9rem, 16vw, 15rem); height: auto; }
 #dues > :not(.mark) { position: relative; }
 #donate { background: linear-gradient(#08122b33, var(--ink) 80%), url(/rotunda.webp) 62% 10% / auto 190%; }
 .stripe-note { padding: 1.75rem var(--gutter) 0; }

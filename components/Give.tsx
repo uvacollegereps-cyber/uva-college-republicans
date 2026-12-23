@@ -1,12 +1,11 @@
 import { payments } from '@/content/site';
-import { Mark } from './Mark';
 
 /** Dues on the left, donations on the right. */
 export function Give({ dues, donate }: { dues: string; donate: string }) {
   return (
     <div className="give">
       <section id="dues">
-        <Mark />
+        <img className="mark" src="/logo/seal.webp" width={600} height={600} alt="" />
         <h2>Join us</h2>
         <p className="price">{payments.dues.price} a year</p>
         <p>Have your UVA computing ID ready.</p>

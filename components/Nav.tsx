@@ -12,7 +12,7 @@ export function Nav() {
   return (
     <header className="nav">
       <Link href="/" className="wordmark" aria-label="UVA College Republicans, home">
-        <img className="seal" src="/logo/seal.svg" width={1000} height={1000} alt="" />
+        <img className="seal" src="/logo/seal.webp" width={600} height={600} alt="" />
         <span>UVA College<br />Republicans</span>
       </Link>
       <nav aria-label="Main">

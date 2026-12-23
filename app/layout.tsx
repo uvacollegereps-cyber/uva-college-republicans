@@ -20,7 +20,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <Nav />
         <main id="main">{children}</main>
         <footer>
-          <img className="seal" src="/logo/seal.svg" width={1000} height={1000} alt="" />
+          <img className="seal" src="/logo/seal.webp" width={600} height={600} alt="" />
           <p className="footer-name">{site.name}</p>
           {(site.email || site.instagram) && (
             <p>
