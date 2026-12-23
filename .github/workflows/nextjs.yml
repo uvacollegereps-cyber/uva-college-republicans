@@ -55,6 +55,34 @@ jobs:
           export default nextConfig;
           EOF
 
+      - name: Temporarily replace payment page
+        run: |
+          mv app/pay "$RUNNER_TEMP/original-pay"
+          mkdir -p app/pay
+
+          cat > app/pay/page.tsx <<'EOF'
+          export default function PayPage() {
+            return (
+              <main style={{
+                padding: "80px 20px",
+                textAlign: "center",
+                minHeight: "60vh"
+              }}>
+                <h1>Dues and Donations</h1>
+                <p style={{
+                  fontSize: "20px",
+                  marginTop: "24px",
+                  marginBottom: "24px"
+                }}>
+                  Placeholder until Beckett fixes this.
+                  I don&apos;t work for free.
+                </p>
+                <a href="/">Return Home</a>
+              </main>
+            );
+          }
+          EOF
+
       - name: Build with Next.js
         run: npx --no-install next build
 
