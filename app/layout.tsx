@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: { default: site.name, template: `%s | ${site.name}` },
   description: site.description,
 };
-export const viewport: Viewport = { themeColor: '#0c1a3a' };
+export const viewport: Viewport = { themeColor: '#08122b' };
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
