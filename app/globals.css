@@ -1,10 +1,10 @@
 /* Night on Grounds: photocopied black, bone paper, one red, and the angles of the Rotunda's pediment. */
 :root {
-  --ink: #0b0c0f;
-  --ink-up: #181a20;
-  --line: #34373f;
-  --bone: #e9dfc9;
-  --dim: #a8a294;
+  --ink: #0c1a3a;
+  --ink-up: #152752;
+  --line: #33466f;
+  --bone: #f5f1e8;
+  --dim: #aeb6c8;
   --red: #c81824;
   --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
   --display: 'Big Shoulders Variable', Impact, 'Arial Narrow', sans-serif;
@@ -43,7 +43,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Home: the poster fills one side edge to edge, and is sliced against the Rotunda. */
 .hero { display: grid; grid-template-columns: 47% 1fr; height: calc(100svh - 6.5rem); min-height: 38rem; max-height: 62rem; }
 .poster { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%); }
-.hero-copy { display: flex; flex-direction: column; justify-content: end; margin-left: -7vw; padding: 2rem var(--gutter) clamp(4rem, 6vw, 5.5rem) 5vw; background: linear-gradient(#0b0c0f00 30%, #0b0c0fd9 62%, var(--ink)) , url(/rotunda.webp) 50% 0 / auto 88% no-repeat; }
+.hero-copy { display: flex; flex-direction: column; justify-content: end; margin-left: -7vw; padding: 2rem var(--gutter) clamp(4rem, 6vw, 5.5rem) 5vw; background: linear-gradient(#0c1a3a00 30%, #0c1a3ad9 62%, var(--ink)) , url(/rotunda.webp) 50% 0 / auto 88% no-repeat; }
 .hero h1 { font-size: clamp(4rem, 8.6vw, 9.5rem); }
 .hero p { max-width: 34rem; margin-top: 1.5rem; font-size: clamp(1.125rem, 1.4vw, 1.3rem); }
 
@@ -53,7 +53,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .flyer h2 { padding: 0 var(--gutter); font-size: clamp(4rem, 14.2vw, 17rem); line-height: .92; }
 .tabs-note { padding: clamp(1.5rem, 2.5vw, 2.25rem) var(--gutter) 1.5rem; font-size: 1.25rem; font-weight: 600; }
 .tabs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; height: 10rem; }
-.tabs a { display: grid; place-content: center; height: 10rem; background: var(--bone); border-left: 2px dashed #0b0c0f80; text-align: center; text-decoration: none; transform-origin: 50% 0; transition: transform .2s, background .15s, color .15s; }
+.tabs a { display: grid; place-content: center; height: 10rem; background: var(--bone); border-left: 2px dashed #0c1a3a80; text-align: center; text-decoration: none; transform-origin: 50% 0; transition: transform .2s, background .15s, color .15s; }
 .tabs li:first-child a { border-left: 0; }
 .tabs b { display: block; font: 900 clamp(2rem, 4vw, 3.75rem)/1 var(--display); text-transform: uppercase; white-space: nowrap; }
 .tabs a:hover { background: var(--red); color: #fff; transform: perspective(500px) rotateX(-20deg); }
@@ -64,7 +64,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .lawn { position: relative; margin-top: clamp(2rem, 4vw, 3.5rem); }
 .lawn h2 { padding: 0 var(--gutter) 2.5vw; font-size: 7.1vw; line-height: .92; }
-.lawn h2 span { color: #e8323f; }
+.lawn h2 span { color: #f2404d; }
 .lawn img { width: 100%; }
 .panels { display: grid; grid-template-columns: repeat(3, 1fr); }
 .panels > div { --slant: 3.5vw; --bg: var(--ink); position: relative; display: flex; flex-direction: column; padding: 0 calc(var(--slant) + 1rem) 2.75rem var(--gutter); background: var(--bg); }
@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #dues { background: var(--red) url(/dust.webp); color: #fff; --gap: var(--red); --accent: var(--ink); }
 #dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(13rem, 24vw, 27rem); color: var(--ink); --accent: #fff; }
 #dues > :not(.mark) { position: relative; }
-#donate { background: linear-gradient(#0b0c0f33, var(--ink) 80%), url(/rotunda.webp) 62% 10% / auto 190%; }
+#donate { background: linear-gradient(#0c1a3a33, var(--ink) 80%), url(/rotunda.webp) 62% 10% / auto 190%; }
 .stripe-note { padding: 1.75rem var(--gutter) 0; }
 
 footer { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1.75rem; align-items: center; padding: 3.5rem var(--gutter); }
