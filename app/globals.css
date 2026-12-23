@@ -86,7 +86,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .give .price { font: 800 2.25rem/1 var(--display); text-transform: uppercase; }
 .give .button { margin-top: 1.75rem; }
 #dues { background: var(--red) url(/dust.webp); color: #fff; --gap: var(--red); --accent: var(--ink); }
-#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(13rem, 24vw, 27rem); color: var(--ink); --accent: #fff; }
+#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(13rem, 24vw, 27rem); color: #10214d; --accent: #fff; }
 #dues > :not(.mark) { position: relative; }
 #donate { background: linear-gradient(#08122b33, var(--ink) 80%), url(/rotunda.webp) 62% 10% / auto 190%; }
 .stripe-note { padding: 1.75rem var(--gutter) 0; }
