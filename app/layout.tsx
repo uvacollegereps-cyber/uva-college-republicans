@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
-import '@fontsource-variable/archivo/wdth.css';
-import '@fontsource/anton/latin-400.css';
+import '@fontsource-variable/familjen-grotesk';
+import '@fontsource/londrina-solid/latin-900.css';
 import './globals.css';
 import { Nav } from '@/components/Nav';
 import { site } from '@/content/site';
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: { default: site.name, template: `%s | ${site.name}` },
   description: site.description,
 };
-export const viewport: Viewport = { themeColor: '#0a142e' };
+export const viewport: Viewport = { themeColor: '#efebe1' };
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
@@ -19,7 +19,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">Skip to content</a>
         <Nav />
         <main id="main">{children}</main>
-        <footer>
+        <footer className="wall navy coat">
           <p className="footer-name">{site.name}</p>
           {(site.email || site.instagram) && (
             <p>

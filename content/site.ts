@@ -3,7 +3,7 @@ export const site = {
   name: 'UVA College Republicans',
   description: 'The College Republicans at the University of Virginia. Meetings, speakers, campaigns and dues.',
 
-  // Runs across the red band on the home page.
+  // Headline of the tear-off flyer on the home page.
   meeting: 'Every Tuesday at 7 PM',
 
   // Set to null to hide.
