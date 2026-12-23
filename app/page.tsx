@@ -26,7 +26,7 @@ export default function Home() {
       <section className="work">
         <div className="lawn">
           <h2>Less posting. <span>More showing up.</span></h2>
-          <img src="/photos/white-house.webp" width={1800} height={999} loading="lazy"
+          <img src="/photos/white-house.webp" width={1800} height={1056} loading="lazy"
             alt="About twenty club members in suits and coats at the White House, with an American flag behind them" />
         </div>
         <div className="panels">

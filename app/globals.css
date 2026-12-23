@@ -63,8 +63,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .more { padding: 1.75rem var(--gutter) 0; text-align: right; font-weight: 600; }
 
 .lawn { position: relative; margin-top: clamp(2rem, 4vw, 3.5rem); }
-.lawn h2 { position: absolute; z-index: 1; top: 3.2vw; left: var(--gutter); font-size: 8.4vw; line-height: .92; }
-.lawn h2 span { display: block; color: #e8323f; }
+.lawn h2 { padding: 0 var(--gutter) 2.5vw; font-size: 7.1vw; line-height: .92; }
+.lawn h2 span { color: #e8323f; }
 .lawn img { width: 100%; }
 .panels { display: grid; grid-template-columns: repeat(3, 1fr); }
 .panels > div { --slant: 3.5vw; --bg: var(--ink); position: relative; display: flex; flex-direction: column; padding: 0 calc(var(--slant) + 1rem) 2.75rem var(--gutter); background: var(--bg); }
@@ -142,7 +142,8 @@ footer a { margin-right: 1.25rem; }
   .tabs a { height: 7rem; font-size: .9375rem; line-height: 1.2; }
   .tabs li:nth-child(n + 4) { display: none; }
   .panels, .give { grid-template-columns: 1fr; }
-  .lawn h2 { position: static; padding: 2rem var(--gutter) 1.5rem; font-size: 17.5vw; }
+  .lawn h2 { padding: 2rem var(--gutter) 1.5rem; font-size: 17.5vw; }
+  .lawn h2 span { display: block; }
   .panels > div { --slant: 3rem; padding: 0 var(--gutter) 5rem; }
   .panels > div + div { margin: calc(-1 * var(--slant)) 0 0; padding: 0 var(--gutter) 5rem; clip-path: polygon(0 var(--slant), 100% 0, 100% 100%, 0 100%); }
   .panels > div:last-child { padding-bottom: 2.5rem; }
