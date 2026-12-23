@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Serpentine } from '@/components/Serpentine';
 import { payments } from '@/content/site';
 
 export const metadata: Metadata = { title: 'Dues and donations' };
@@ -10,7 +9,6 @@ export default function PayPage() {
       <div className="pay-copy">
         <h1>Chip in.</h1>
         <p>Members pay dues. Alumni, parents and friends can give any amount.</p>
-        <Serpentine stripes={5} />
       </div>
       <div className="pay">
         <section id="dues">
