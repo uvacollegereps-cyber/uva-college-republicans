@@ -27,20 +27,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .skip:focus { left: 1rem; top: 1rem; }
 .tag { padding: .1rem .45rem; font: 600 .75rem/1.4 'Familjen Grotesk Variable', sans-serif; text-transform: none; border: 1px dashed currentColor; }
 
-.nav { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; height: 5rem; padding: 0 var(--gutter); }
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; height: 6.5rem; padding: 0 var(--gutter); }
 .nav a { text-decoration: none; }
 .nav nav { display: flex; gap: clamp(1.1rem, 3vw, 2.25rem); font-weight: 600; }
 .nav nav a { padding: .4rem 0; border-bottom: 3px solid transparent; }
 .nav nav a:hover, .nav nav a[aria-current] { border-color: var(--red); }
 .wordmark { display: flex; align-items: center; gap: .85rem; font: 800 1.25rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em; }
-.wordmark .mark { width: 3.6rem; }
+.seal { height: auto; }
+.wordmark .seal { width: 5.5rem; }
 
 .button { display: inline-block; padding: .95rem 1.9rem; clip-path: var(--cut); background: var(--bone); color: var(--ink); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s, color .15s; }
 .button:hover { background: #fff; }
 .button:focus-visible { outline-offset: -6px; }
 
 /* Home: the poster fills one side edge to edge, and is sliced against the Rotunda. */
-.hero { display: grid; grid-template-columns: 47% 1fr; height: calc(100svh - 5rem); min-height: 38rem; max-height: 62rem; }
+.hero { display: grid; grid-template-columns: 47% 1fr; height: calc(100svh - 6.5rem); min-height: 38rem; max-height: 62rem; }
 .poster { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%); }
 .hero-copy { display: flex; flex-direction: column; justify-content: end; margin-left: -7vw; padding: 2rem var(--gutter) clamp(4rem, 6vw, 5.5rem) 5vw; background: linear-gradient(#0b0c0f00 30%, #0b0c0fd9 62%, var(--ink)) , url(/rotunda.webp) 50% 0 / auto 88% no-repeat; }
 .hero h1 { font-size: clamp(4rem, 8.6vw, 9.5rem); }
@@ -81,13 +82,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .give .price { font: 800 2.25rem/1 var(--display); text-transform: uppercase; }
 .give .button { margin-top: 1.75rem; }
 #dues { background: var(--red) url(/dust.webp); color: #fff; --gap: var(--red); --accent: var(--ink); }
-#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(11rem, 19vw, 21rem); color: var(--ink); --accent: #fff; }
+#dues .mark { position: absolute; top: 2.5rem; right: var(--gutter); width: clamp(13rem, 24vw, 27rem); color: var(--ink); --accent: #fff; }
 #dues > :not(.mark) { position: relative; }
 #donate { background: linear-gradient(#0b0c0f33, var(--ink) 80%), url(/rotunda.webp) 62% 10% / auto 190%; }
 .stripe-note { padding: 1.75rem var(--gutter) 0; }
 
 footer { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1.75rem; align-items: center; padding: 3.5rem var(--gutter); }
-footer .mark { grid-row: span 3; width: 6.5rem; }
+footer .seal { grid-row: span 3; width: 8.5rem; }
 footer a { margin-right: 1.25rem; }
 .footer-name { font: 800 1.75rem/1.1 var(--display); text-transform: uppercase; }
 .fine { font-size: .9375rem; color: var(--dim); }
@@ -150,7 +151,7 @@ footer a { margin-right: 1.25rem; }
 }
 @media (max-width: 480px) {
   .wordmark span { display: none; } /* the headline says who we are */
-  footer .mark { grid-row: auto; grid-column: 1; width: 5rem; }
+  footer .seal { grid-row: auto; width: 7rem; }
   footer { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {

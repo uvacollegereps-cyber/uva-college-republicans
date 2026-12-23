@@ -1,7 +1,6 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Mark } from './Mark';
 
 const links = [
   { href: '/calendar', label: 'Calendar' },
@@ -13,7 +12,7 @@ export function Nav() {
   return (
     <header className="nav">
       <Link href="/" className="wordmark" aria-label="UVA College Republicans, home">
-        <Mark />
+        <img className="seal" src="/logo/seal.svg" width={1000} height={1000} alt="" />
         <span>UVA College<br />Republicans</span>
       </Link>
       <nav aria-label="Main">

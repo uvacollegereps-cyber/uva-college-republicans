@@ -3,7 +3,6 @@ import type { ReactNode } from 'react';
 import '@fontsource-variable/familjen-grotesk';
 import '@fontsource-variable/big-shoulders';
 import './globals.css';
-import { Mark } from '@/components/Mark';
 import { Nav } from '@/components/Nav';
 import { site } from '@/content/site';
 
@@ -21,7 +20,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <Nav />
         <main id="main">{children}</main>
         <footer>
-          <Mark />
+          <img className="seal" src="/logo/seal.svg" width={1000} height={1000} alt="" />
           <p className="footer-name">{site.name}</p>
           {(site.email || site.instagram) && (
             <p>
