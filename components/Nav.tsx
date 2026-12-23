@@ -11,7 +11,7 @@ const links = [
 export function Nav() {
   const path = usePathname();
   return (
-    <header className={path.startsWith('/pay') ? 'wall nav gold' : 'wall nav'}>
+    <header className="nav">
       <Link href="/" className="wordmark" aria-label="UVA College Republicans, home">
         <Mark />
         <span>UVA College<br />Republicans</span>

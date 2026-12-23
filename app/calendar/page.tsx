@@ -7,14 +7,12 @@ export const metadata: Metadata = { title: 'Calendar' };
 
 export default function CalendarPage() {
   return (
-    <div className="wall page">
+    <div className="page">
       <div className="page-head">
-        <h1 className="paint">Calendar</h1>
+        <h1>Calendar</h1>
         <p>All times are Charlottesville time. <a href="/calendar.ics" download="uva-crs.ics">Add every event to your calendar</a></p>
       </div>
-      <div className="sheet">
-        <Calendar events={expandEvents(events)} builtOn={today()} />
-      </div>
+      <Calendar events={expandEvents(events)} builtOn={today()} />
     </div>
   );
 }

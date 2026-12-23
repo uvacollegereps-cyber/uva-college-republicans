@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440"><rect width="440" height="440" rx="70" fill="#c81824"/><g transform="translate(220 220) scale(.86) translate(-230 -182)">
-      <g fill="#ffffff">
-        <path d="M46 160a114 114 0 0 1 228 0z" />
-        <path d="M36 166h248v12H36zM26 184h268v22H26z" />
-        <path d="M34 212h50v8h-5l3 82h6v14H30v-14h6l3-82h-5zM102 212h50v8h-5l3 82h6v14H98v-14h6l3-82h-5zM170 212h50v8h-5l3 82h6v14h-58v-14h6l3-82h-5zM238 212h50v8h-5l3 82h6v14h-58v-14h6l3-82h-5z" />
-        <path d="M27 188C7 198 9 232 17 250l-11 14 19-4C29 236 21 214 38 204z" />
-      </g>
-      <g transform="translate(9 -13)">
-      <g stroke="#c81824" stroke-width="9" stroke-linejoin="round">
-        <path fill="#ffffff" d="M270 82c50-22 102 6 110 58 6 38-4 74 4 102 5 18 26 16 27-4l27 2c1 46-64 58-80 14-8-22-6-40-12-54-24 20-68 20-86-4-28-38-26-98 10-114z" />
-        <path fill="#0a142e" d="M280 86c-42-14-84 10-86 56-2 38 24 68 53 64 31-4 46-40 44-75-1-18-3-34-11-45z" />
-      </g>
-      <path fill="#c81824" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" d="M328 190c10 26 36 42 74 32-24-6-40-22-44-44z" />
-      <path fill="#c81824" d="M334 114l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" />
-      </g>
-    </g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440"><path fill="#c81824" d="M40 0H440V400L400 440H0V40z"/><g transform="translate(20 10)"><path fill="#e9dfc9" d="M98 108L40 44L0 76L4 160L30 224L80 256L98 226z"/><path fill="#e9dfc9" d="M302 108L360 44L400 76L396 160L370 224L320 256L302 226z"/><path fill="#0b0c0f" d="M88 126L43 72L20 90L24 154L46 206L76 227L88 208z"/><path fill="#0b0c0f" d="M312 126L357 72L380 90L376 154L354 206L324 227L312 208z"/><path fill="#e9dfc9" d="M112 88L124 58L154 32L182 22L218 22L246 32L276 58L288 88z"/><path fill="#e9dfc9" d="M106 95L294 95L294 105L106 105z"/><path fill="#e9dfc9" d="M106 112L186 112L106 154z"/><path fill="#e9dfc9" d="M294 112L214 112L294 154z"/><path fill="#e9dfc9" d="M200 113L304 168L304 184L96 184L96 168z"/><path fill="#c81824" d="M200 130L268 167L132 167z"/><path fill="#e9dfc9" d="M106 191L146 191L146 206L106 191.1z"/><path fill="#e9dfc9" d="M294 191L254 191L254 206L294 191.1z"/><path fill="#0b0c0f" d="M106 198L146 214L146 226L116 216z"/><path fill="#0b0c0f" d="M294 198L254 214L254 226L284 216z"/><path fill="#e9dfc9" d="M106 210L114 222L146 233L146 262L128 254L106 228z"/><path fill="#e9dfc9" d="M294 210L286 222L254 233L254 262L272 254L294 228z"/><path fill="#e9dfc9" d="M153 191L170 191L170 264L153 250z"/><path fill="#e9dfc9" d="M247 191L230 191L230 264L247 250z"/><path fill="#e9dfc9" d="M177 191L194 191L194 400L180 384z"/><path fill="#e9dfc9" d="M223 191L206 191L206 400L220 384z"/><path fill="#e9dfc9" d="M106 240L124 262L146 272L146 296L112 318L66 322L34 300L74 300L100 282z"/><path fill="#e9dfc9" d="M294 240L276 262L254 272L254 296L288 318L334 322L366 300L326 300L300 282z"/></g></svg>
