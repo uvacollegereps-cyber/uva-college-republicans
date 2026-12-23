@@ -1,19 +1,6 @@
 import type { NextConfig } from 'next';
 
-const config: NextConfig = {
-  poweredByHeader: false,
-  async headers() {
-    return [
-      {
-        source: '/:path*',
-        headers: [
-          { key: 'X-Frame-Options', value: 'DENY' },
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-        ],
-      },
-    ];
-  },
-};
+// GitHub Pages serves plain files, so the site is exported as static HTML.
+const config: NextConfig = { output: 'export', trailingSlash: true };
 
 export default config;

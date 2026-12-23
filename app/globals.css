@@ -18,10 +18,8 @@ a { color: inherit; text-underline-offset: .2em; }
 ol { list-style: none; padding: 0; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
-fieldset { border: 0; padding: 0; min-width: 0; }
 :focus-visible { outline: 3px solid var(--flare); outline-offset: 3px; }
 .hero :focus-visible, .join :focus-visible { outline-color: var(--white); }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .skip { position: absolute; left: -999px; background: var(--white); padding: .75rem 1rem; z-index: 2; }
 .skip:focus { left: 1rem; top: 1rem; }
 .fine { font-size: .875rem; }
@@ -39,7 +37,6 @@ fieldset { border: 0; padding: 0; min-width: 0; }
 .button:hover { background: #b82d0d; border-color: #b82d0d; }
 .button.ghost { background: transparent; border-color: currentColor; }
 .button.ghost:hover { background: var(--white); border-color: var(--white); color: var(--navy); }
-.button:disabled { opacity: .65; cursor: wait; }
 .wide { width: 100%; font-size: 1.125rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 
@@ -105,35 +102,15 @@ footer .fine { color: var(--navy-soft); }
 .pay-copy { display: flex; flex-direction: column; background: var(--navy); color: var(--white); padding: clamp(2.5rem, 6vw, 5.5rem) 0 0 var(--gutter); overflow: hidden; }
 .pay-copy p { max-width: 28rem; margin-top: 1.25rem; padding-right: 1.5rem; }
 .pay-copy .serpentine { margin: auto 0 2rem calc(-1 * var(--gutter)); width: calc(100% + var(--gutter)); height: 210px; padding-top: 2rem; }
-.pay { padding: clamp(2rem, 6vw, 5.5rem) var(--gutter); display: grid; gap: 1.75rem; align-content: start; max-width: 44rem; }
-.pay legend { padding: 0; font-weight: 700; font-size: 1.25rem; margin-bottom: .75rem; }
-.switch { display: grid; grid-template-columns: 1fr 1fr; background: var(--mist); padding: .3rem; position: relative; }
-.switch input { position: absolute; opacity: 0; }
-.switch label { cursor: pointer; }
-.switch label span { display: block; padding: .75rem; text-align: center; font-weight: 700; }
-.switch input:checked + span { background: var(--navy); color: var(--white); }
-.switch input:focus-visible + span { outline: 3px solid var(--flare); outline-offset: 2px; }
-.plans label { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; padding: 1.1rem 1.25rem; border: 2px solid var(--rule); cursor: pointer; }
-.plans label + label { margin-top: .75rem; }
-.plans label:has(:checked) { border-color: var(--navy); }
-.plans input { width: 1.2rem; height: 1.2rem; accent-color: var(--flare); }
-.plans b { display: block; }
-.plans strong { font-size: 2rem; font-stretch: 62%; font-weight: 850; }
-.presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
-.presets button { padding: .9rem .25rem; background: var(--white); border: 2px solid var(--rule); font-weight: 700; }
-.presets button:hover { border-color: var(--navy); }
-.presets button[aria-pressed='true'] { background: var(--navy); border-color: var(--navy); color: var(--white); }
-.other { display: block; margin-top: 1.25rem; font-weight: 600; }
-.other > span { display: flex; align-items: center; margin-top: .4rem; border: 2px solid var(--navy-soft); }
-.other i { padding-left: 1rem; font-style: normal; }
-.other input { flex: 1; min-width: 0; padding: .8rem .5rem; border: 0; background: none; outline: 0; }
-.other > span:focus-within { border-color: var(--flare); }
-.error { padding: .9rem 1.1rem; background: #fdece7; color: #8d210a; font-weight: 600; }
+.pay { padding: clamp(2rem, 6vw, 5.5rem) var(--gutter); max-width: 44rem; }
+.pay section + section { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--rule); }
+.pay h2 { font-size: 2.75rem; }
+.pay .price { margin-top: .75rem; font-size: 1.375rem; font-weight: 700; }
+.pay section p { margin-bottom: 1.25rem; }
+.pay .price + p, .pay h2 + p:not(.price) { margin-top: .5rem; }
+.pay .wide { text-align: center; }
+.pay > .fine { margin-top: 2.5rem; }
 .pay .fine { color: var(--navy-soft); }
-.status { min-height: 60vh; }
-.status h1 { max-width: 10em; }
-.status p { margin: 1.5rem 0 2rem; font-size: 1.2rem; max-width: 34rem; }
-
 @media (max-width: 760px) {
   .coming, .about dl, .pay-page { grid-template-columns: minmax(0, 1fr); }
   .coming .more { grid-column: 1; }
@@ -147,4 +124,3 @@ footer .fine { color: var(--navy-soft); }
   html { scroll-behavior: auto; }
   *, *::before { animation: none !important; transition: none !important; }
 }
-.pay legend .tag { margin-left: .6rem; }

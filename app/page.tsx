@@ -1,14 +1,10 @@
 import Link from 'next/link';
 import { Serpentine } from '@/components/Serpentine';
+import { Upcoming } from '@/components/Upcoming';
 import { events } from '@/content/events';
-import { expandEvents, formatDate, formatTime, today } from '@/lib/events';
-
-export const revalidate = 3600; // keeps "coming up" current
+import { expandEvents, today } from '@/lib/events';
 
 export default function Home() {
-  const now = today();
-  const upcoming = expandEvents(events).filter((e) => e.date >= now).slice(0, 3);
-
   return (
     <>
       <section className="hero">
@@ -25,21 +21,7 @@ export default function Home() {
 
       <section className="section coming">
         <h2>Coming up</h2>
-        {upcoming.length ? (
-          <ol>
-            {upcoming.map((e) => (
-              <li key={e.id}>
-                <time dateTime={e.date}>{formatDate(e.date, { month: 'short', day: 'numeric' })}</time>
-                <div>
-                  <h3>{e.title}{e.example && <small className="tag">Example</small>}</h3>
-                  <p>{formatDate(e.date, { weekday: 'long' })} at {formatTime(e.start)}, {e.location}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <p>The next events are being planned. Check back soon.</p>
-        )}
+        <Upcoming events={expandEvents(events)} builtOn={today()} />
         <Link className="more" href="/calendar">Full calendar</Link>
       </section>
 
@@ -57,7 +39,7 @@ export default function Home() {
         <p>Dues keep the lights on. Donations put more students on the trail.</p>
         <div className="actions">
           <Link className="button" href="/pay">Pay dues</Link>
-          <Link className="button ghost" href="/pay?type=donate">Donate</Link>
+          <Link className="button ghost" href="/pay#donate">Donate</Link>
         </div>
       </section>
     </>

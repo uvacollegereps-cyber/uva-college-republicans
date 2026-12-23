@@ -3,23 +3,13 @@ export const site = {
   name: 'UVA College Republicans',
   description: 'The College Republicans at the University of Virginia. Meetings, speakers, campaigns and dues.',
 
-  // Leave as null to hide. Example: 'board@example.org'
-  email: null as string | null,
-  // Full link. Example: 'https://www.instagram.com/yourhandle'
-  instagram: null as string | null,
+  // Set to null to hide.
+  email: 'uvacollegereps@gmail.com' as string | null,
+  instagram: 'https://www.instagram.com/crsatuva/' as string | null,
 };
 
+// Stripe Payment Links. If you change the dues price in Stripe, change it here too.
 export const payments = {
-  // PLACEHOLDER AMOUNTS. Set the real ones, then change duesConfirmed to true.
-  // While it is false, the site labels them as examples and refuses to charge
-  // dues with a live Stripe key.
-  duesConfirmed: false,
-  dues: [
-    { id: 'semester', name: 'Semester', note: 'Good through the end of this semester', cents: 1500 },
-    { id: 'year', name: 'Full year', note: 'Fall and spring', cents: 2500 },
-  ],
-
-  donationPresets: [25, 50, 100, 250], // dollars
-  donationMin: 5, // dollars
-  donationMax: 2500, // dollars, a guard against typos
+  dues: { price: '$25', link: 'https://buy.stripe.com/fZu28t8Zm0IQaQ31VU2Ry00' },
+  donate: { link: 'https://donate.stripe.com/5kQ00la3q77e7DR2ZY2Ry01' },
 };

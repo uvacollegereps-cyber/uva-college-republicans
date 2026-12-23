@@ -3,7 +3,7 @@ export type EventEntry = {
   title: string;
   date: string;
   start: string;
-  end: string;
+  end?: string;
   location: string;
   description: string;
   repeatUntil?: string;
@@ -107,7 +107,7 @@ export function toIcs(events: ClubEvent[], name: string, now = new Date()): stri
       `UID:${e.id}@uva-college-republicans`,
       `DTSTAMP:${icsTime(now)}`,
       `DTSTART:${icsTime(toUtc(e.date, e.start))}`,
-      `DTEND:${icsTime(toUtc(e.date, e.end))}`,
+      ...(e.end ? [`DTEND:${icsTime(toUtc(e.date, e.end))}`] : []),
       `SUMMARY:${icsText(e.example ? `[Example] ${e.title}` : e.title)}`,
       `LOCATION:${icsText(e.location)}`,
       `DESCRIPTION:${icsText(e.description)}`,

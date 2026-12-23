@@ -1,12 +1,15 @@
 'use client';
 import { useState } from 'react';
+import { useToday } from '@/lib/useToday';
 import { addMonths, formatDate, formatTime, monthGrid, type ClubEvent } from '@/lib/events';
 
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
-export function Calendar({ events, today }: { events: ClubEvent[]; today: string }) {
+export function Calendar({ events, builtOn }: { events: ClubEvent[]; builtOn: string }) {
+  const today = useToday(builtOn);
   const next = events.find((e) => e.date >= today);
-  const [month, setMonth] = useState((next?.date ?? today).slice(0, 7));
+  const [chosen, setMonth] = useState<string | null>(null);
+  const month = chosen ?? (next?.date ?? today).slice(0, 7);
   const shown = events.filter((e) => e.date.startsWith(month));
 
   return (
@@ -60,7 +63,7 @@ export function Calendar({ events, today }: { events: ClubEvent[]; today: string
               </time>
               <div>
                 <h3>{e.title}{e.example && <small className="tag">Example</small>}</h3>
-                <p className="when">{formatTime(e.start)} to {formatTime(e.end)}, {e.location}</p>
+                <p className="when">{formatTime(e.start)}{e.end && ` to ${formatTime(e.end)}`}, {e.location}</p>
                 <p>{e.description}</p>
               </div>
             </li>
