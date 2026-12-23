@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { events } from '@/content/events';
 import { site } from '@/content/site';
 import { expandEvents, toIcs } from '@/lib/events';
