@@ -7,7 +7,7 @@ export const site = {
   meeting: 'Every Tuesday at 7 PM',
 
   // Set to null to hide.
-  email: 'uvacollegereps@gmail.com' as string | null,
+  email: 'crsatuva@gmail.com' as string | null,
   instagram: 'https://www.instagram.com/crsatuva/' as string | null,
 };
 
