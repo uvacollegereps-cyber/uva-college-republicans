@@ -36,7 +36,7 @@ export default function Home() {
             <p>Taxes, free speech, foreign policy. Bring an opinion and be ready to defend it.</p>
           </div>
           <div>
-            <img src="/photos/campaign.webp" width={1100} height={708} loading="lazy" alt="Ten club members outdoors with a campaign sign and a large American flag" />
+            <img src="/photos/campaign.webp" width={680} height={449} loading="lazy" alt="About thirty club members outdoors holding handmade campaign signs and Trump Vance 2024 signs" />
             <h3>Work a race</h3>
             <p>Knock doors and make calls for Republican candidates in Charlottesville and across Virginia.</p>
           </div>

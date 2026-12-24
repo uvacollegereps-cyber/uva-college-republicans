@@ -71,7 +71,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .panels > :nth-child(3) { --bg: var(--bone); color: var(--ink); }
 .panels > div:last-child { padding-right: var(--gutter); }
 .panels img { position: absolute; inset: 0 0 auto; width: 100%; height: 25vw; object-fit: cover; }
-.panels > :nth-child(2) img { object-position: left; }
 .panels > div::before { content: ''; height: 25vw; margin-bottom: 1.5rem; }
 .panels h3 { font-size: clamp(3.25rem, 5.6vw, 6.5rem); }
 .panels p { max-width: 24rem; margin-top: 1rem; }
